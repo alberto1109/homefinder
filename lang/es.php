@@ -1,0 +1,61 @@
+<?php
+return [
+    
+    'catalogo' => 'Catálogo de Propiedades',
+    'publicar' => 'Publicar Inmueble',
+    'entrar' => 'Entrar',
+    'salir' => 'Salir',
+    'hola' => 'Hola',
+    'preferencias' => 'IDIOMA',
+    'footer_texto' => 'Tu portal inmobiliario premium.',
+    'si' => 'Sí',
+    'no' => 'No',
+    'editar' => 'Editar',
+    'eliminar' => 'Eliminar',
+    'acciones' => 'Acciones',
+    'detalles' => 'Detalles',
+
+    
+    'inicio_sesion' => 'Inicio de Sesión',
+    'registro_usuario' => 'Registro de Usuario',
+    'registro' => 'Registro',
+    'email' => 'Correo Electrónico',
+    'password' => 'Contraseña',
+    'nombre' => 'Nombre Completo',
+    'no_cuenta' => '¿No tienes cuenta? Regístrate aquí',
+    'ya_cuenta' => '¿Ya tienes cuenta? Entra aquí',
+    'btn_login' => 'Iniciar Sesión',
+    'btn_registro' => 'Crear Cuenta',
+    'log_t' => 'Inicio de Sesión',
+    'f_email' => 'Correo Electrónico',
+    'f_pass' => 'Contraseña',
+    'log_msg' => '¿No tienes cuenta?',
+    'reg' => 'Regístrate aquí',
+
+   
+    'añadir_propiedad' => 'Nueva Propiedad',
+    'titulo' => 'Título',
+    'ej_titulo' => 'Ej: Ático luminoso en el centro',
+    'precio' => 'Precio (€)',
+    'direccion' => 'Dirección',
+    'ej_direccion' => 'Calle, Número, Ciudad',
+    'metros' => 'Metros Cuadrados (m²)',
+    'tipo_inmueble' => 'Tipo de Inmueble',
+    'opcion_piso' => 'Piso',
+    'opcion_casa' => 'Casa',
+    'piso' => 'Piso',
+    'casa' => 'Casa',
+    'f_planta' => 'Planta',
+    'f_jardin' => 'Jardín',
+    'metros_jardin' => 'Metros de Jardín (m²)',
+    'f_piscina' => 'Piscina',
+    'tiene_piscina' => 'Tiene Piscina',
+    'f_ascensor' => 'Ascensor',
+    'tiene_ascensor' => 'Tiene Ascensor',
+    'imagen' => 'Imagen', 
+    'btn_guardar' => 'CREAR PROPIEDAD',
+    
+   
+    'no_propiedades' => 'No hay propiedades disponibles.',
+    'confirmar_borrar' => '¿Seguro que deseas eliminar esta propiedad?'
+];
